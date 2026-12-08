@@ -1,26 +1,102 @@
-id,date,time,team,kit,shirt_era,wearer
-1,14/10/2026,12:15,Arsenal,A,Current,M
-2,14/10/2026,14:30,FC Barcelona,H,25/26,F
-3,15/10/2026,9:00,Chelsea,H,Current,M
-4,17/10/2026,16:45,PSG,H,N/A,M
-5,21/10/2026,16:00,Liverpool,A,Current,F
-6,21/10/2026,16:45,Arsenal,H,Current,M
-7,21/10/2026,17:00,Man City,A,N/A,M
-8,22/10/2026,18:00,Chelsea,H,Current,M
-9,23/10/2026,13:45,FC Barcelona,A,Current,M
-10,23/10/2026,14:15,Arsenal,H,Current,M
-11,25/10/2026,10:05,Chelsea,H,Current,F
-12,28/10/2026,13:30,Man City,H,N/A,M
-13,28/10/2026,15:15,Liverpool,H,N/A,M
-14,28/10/2026,17:30,West Ham,A,Current,F
-15,28/10/2026,17:45,Arsenal,H,N/A,F
-16,28/10/2026,19:00,Man United,H,Current,M
-17,1/11/2026,9:45,Liverpool,A,Current,M
-18,1/11/2026,13:15,Chelsea,A,Current,M
-19,1/11/2026,13:30,PSG,H,N/A,M
-20,2/11/2026,17:00,Arsenal,A,Current,F
-21,2/11/2026,19:00,Arsenal,H,N/A,M
-22,3/11/2026,14:15,West Ham,H,Current,F
-23,4/11/2026,12:00,Liverpool,H,Current,M
-24,4/11/2026,1:45,Arsenal,A,Current,M
-25,4/11/2026,2:30,FC Barcelona,H,23/24,M
+id,date,time,team,kit,season,wearer,number
+1,14/10/2026,12:15,Arsenal,A,Current,M,10
+2,14/10/2026,14:30,FC Barcelona,H,25/26,F,11
+3,15/10/2026,09:00,Chelsea,H,Current,M,27
+4,17/10/2026,16:45,PSG,H,,M,20
+5,21/10/2026,16:00,Liverpool,A,Current,F,7
+6,21/10/2026,16:45,Arsenal,H,Current,M,3
+7,21/10/2026,17:00,Man City,A,,M,7
+8,22/10/2026,18:00,Chelsea,H,Current,M,4
+9,23/10/2026,13:45,FC Barcelona,A,Current,M,1
+10,23/10/2026,14:15,Arsenal,H,Current,M,36
+11,25/10/2026,10:05,Chelsea,H,Current,F,15
+12,28/10/2026,13:30,Man City,H,,M,35
+13,28/10/2026,15:15,Liverpool,H,,M,11
+14,28/10/2026,17:30,West Ham,A,Current,F,40
+15,28/10/2026,17:45,Arsenal,H,,F,4
+16,28/10/2026,19:00,Man United,H,Current,M,37
+17,01/11/2026,09:45,Liverpool,A,Current,M,11
+18,01/11/2026,13:15,Chelsea,A,Current,M,3
+19,01/11/2026,13:30,PSG,H,,M,7
+20,02/11/2026,17:00,Arsenal,A,Current,F,14
+21,02/11/2026,19:00,Arsenal,H,,M,25
+22,03/11/2026,14:15,West Ham,H,Current,F,36
+23,04/11/2026,01:45,Arsenal,A,Current,M,61
+24,04/11/2026,02:30,FC Barcelona,H,23/24,M,67
+25,04/11/2026,12:00,Liverpool,H,Current,M,9
+26,05/11/2026,11:25,Chelsea,H,Current,M,81
+27,05/11/2026,15:10,Arsenal,A,,M,7
+28,05/11/2026,17:15,Arsenal,H,,M,55
+29,05/11/2026,19:00,West Ham,A,Current,F,48
+30,06/11/2026,11:30,PSG,H,Current,M,67
+31,06/11/2026,11:45,Man City,H,Current,M,2
+32,07/11/2026,18:40,Arsenal,H,Current,F,40
+33,08/11/2026,12:00,PSG,H,,M,20
+34,09/11/2026,09:05,West Ham,H,Current,F,5
+35,09/11/2026,14:35,Liverpool,H,,M,50
+36,09/11/2026,17:15,Liverpool,H,Current,M,22
+37,10/11/2026,10:30,Man City,A,Current,F,26
+38,10/11/2026,18:10,Arsenal,H,Current,M,6
+39,11/11/2026,16:35,Chelsea,H,Current,M,28
+40,12/11/2026,10:50,Chelsea,A,,M,7
+41,12/11/2026,17:30,FC Barcelona,H,Current,M,37
+42,13/11/2026,09:00,Man City,H,,M,81
+43,13/11/2026,11:30,Liverpool,A,,M,23
+44,13/11/2026,17:00,FC Barcelona,H,,F,3
+45,14/11/2026,10:30,Man United,H,,F,7
+46,14/11/2026,13:15,PSG,A,Current,M,30
+47,14/11/2026,17:15,West Ham,A,Current,F,11
+48,15/11/2026,13:30,Arsenal,A,Current,M,28
+49,15/11/2026,13:45,West Ham,H,Current,M,48
+50,15/11/2026,16:45,Arsenal,H,,M,69
+51,15/11/2026,18:20,Chelsea,H,,F,35
+52,16/11/2026,10:15,Chelsea,A,Current,M,25
+53,16/11/2026,19:00,FC Barcelona,A,,F,11
+54,17/11/2026,09:45,Chelsea,A,,F,28
+55,17/11/2026,12:45,Chelsea,H,Current,F,17
+56,17/11/2026,19:00,Arsenal,H,Current,M,84
+57,17/11/2026,19:00,West Ham,A,Current,F,11
+58,18/11/2026,12:40,Liverpool,H,,M,99
+59,18/11/2026,14:15,West Ham,H,Current,M,8
+60,18/11/2026,14:45,Chelsea,H,Current,M,30
+61,19/11/2026,09:20,Arsenal,H,,F,7
+62,19/11/2026,09:45,FC Barcelona,A,,M,4
+63,19/11/2026,12:00,Man City,H,Current,M,45
+64,19/11/2026,12:00,Arsenal,H,Current,M,42
+65,19/11/2026,16:45,West Ham,H,,M,10
+66,20/11/2026,11:00,Arsenal,H,,F,7
+67,20/11/2026,12:45,Chelsea,A,,F,69
+68,20/11/2026,12:50,Arsenal,A,Current,M,9
+69,20/11/2026,15:00,Man City,H,Current,M,22
+70,20/11/2026,15:20,Arsenal,A,Current,M,11
+71,20/11/2026,16:10,Arsenal,H,,M,45
+72,20/11/2026,16:30,Chelsea,H,Current,F,47
+73,20/11/2026,17:30,West Ham,H,,F,64
+74,20/11/2026,18:00,Arsenal,A,,F,20
+75,20/11/2026,18:00,West Ham,H,,M,87
+76,21/11/2026,10:05,PSG,H,Current,M,21
+77,21/11/2026,15:25,Arsenal,H,,M,9
+78,21/11/2026,18:30,Chelsea,A,Current,M,14
+79,22/11/2026,14:15,Arsenal,A,Current,M,67
+80,23/11/2026,13:30,Liverpool,H,Current,F,10
+81,23/11/2026,15:15,Liverpool,H,,F,24
+82,24/11/2026,09:00,Chelsea,A,Current,M,14
+83,24/11/2026,11:10,Arsenal,H,25/26,M,11
+84,24/11/2026,13:00,FC Barcelona,H,,F,11
+85,24/11/2026,18:10,Liverpool,H,,M,24
+86,25/11/2026,12:15,Arsenal,H,Current,F,32
+87,25/11/2026,14:30,Liverpool,H,Current,F,1
+88,25/11/2026,17:45,West Ham,A,Current,M,3
+89,25/11/2026,18:55,Man City,A,Current,M,21
+90,25/11/2026,19:25,Liverpool,H,Current,M,6
+91,25/11/2026,19:45,Arsenal,H,25/26,M,14
+92,26/11/2026,11:00,Arsenal,H,,M,31
+93,26/11/2026,11:45,Chelsea,A,25/26,M,24
+94,26/11/2026,12:10,Arsenal,A,Current,M,20
+95,26/11/2026,13:45,FC Barcelona,H,Current,F,9
+96,27/11/2026,13:40,West Ham,A,Current,M,39
+97,28/11/2026,09:30,Man City,H,Current,M,77
+98,28/11/2026,11:00,Man United,H,,M,4
+99,29/11/2026,10:15,PSG,A,Current,M,9
+100,29/11/2026,11:30,FC Barcelona,H,,M,4
+101,29/11/2026,17:50,Liverpool,A,,M,7
